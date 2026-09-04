@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Teko", "Arial Narrow", sans-serif;
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+
+  --color-ink: #08110d;
+  --color-ink-2: #0c1812;
+  --color-panel: #122018;
+  --color-panel-2: #18281e;
+  --color-cream: #efe6d2;
+  --color-moss: #9aab9c;
+  --color-faint: #6e8070;
+  --color-line: #2a3b30;
+  --color-accent: #c5d4c4;
+  --color-accent-fg: #08110d;
+  --color-good: #7fb892;
+  --color-bad: #d07060;
+  --color-sand: #c4a574;
+  --color-water: #3a7a94;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 28px;
+
+  --shadow-soft: 0 18px 40px rgba(0, 0, 0, 0.35);
+}
+
+@layer base {
+  html,
+  body,
+  #app {
+    height: 100%;
+  }
+
+  html {
+    background: var(--color-ink);
+    color: var(--color-cream);
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background: var(--color-ink);
+    color: var(--color-cream);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

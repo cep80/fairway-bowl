@@ -1,0 +1,249 @@
+{
+  "target": "player",
+  "mode": "cast",
+  "prompt": "",
+  "role": "",
+  "input": "/workspace/assets/sprites/golfer-swing/raw-sheet.png",
+  "threshold": 100,
+  "edge_threshold": 150,
+  "duration": 200,
+  "rows": 2,
+  "cols": 3,
+  "cell_size": 128,
+  "fit_scale": 0.85,
+  "trim_border": 4,
+  "edge_clean_depth": 3,
+  "align": "feet",
+  "shared_scale": true,
+  "component_mode": "largest",
+  "component_padding": 0,
+  "min_component_area": 1,
+  "edge_touch_margin": 0,
+  "frame_labels": [
+    "cast-1",
+    "cast-2",
+    "cast-3",
+    "cast-4",
+    "cast-5",
+    "cast-6"
+  ],
+  "frames": [
+    {
+      "grid": [
+        0,
+        0
+      ],
+      "source_box": [
+        0,
+        0,
+        469,
+        704
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 46063,
+      "selected_component_bbox": [
+        133,
+        177,
+        412,
+        613
+      ],
+      "crop_bbox": [
+        133,
+        177,
+        412,
+        613
+      ],
+      "edge_touch": false,
+      "output_size": [
+        64,
+        101
+      ],
+      "paste_position": [
+        32,
+        18
+      ]
+    },
+    {
+      "grid": [
+        0,
+        1
+      ],
+      "source_box": [
+        469,
+        0,
+        938,
+        704
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 42373,
+      "selected_component_bbox": [
+        133,
+        174,
+        394,
+        614
+      ],
+      "crop_bbox": [
+        133,
+        174,
+        394,
+        614
+      ],
+      "edge_touch": false,
+      "output_size": [
+        60,
+        102
+      ],
+      "paste_position": [
+        34,
+        17
+      ]
+    },
+    {
+      "grid": [
+        0,
+        2
+      ],
+      "source_box": [
+        938,
+        0,
+        1407,
+        704
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 47042,
+      "selected_component_bbox": [
+        43,
+        156,
+        306,
+        614
+      ],
+      "crop_bbox": [
+        43,
+        156,
+        306,
+        614
+      ],
+      "edge_touch": false,
+      "output_size": [
+        61,
+        106
+      ],
+      "paste_position": [
+        33,
+        13
+      ]
+    },
+    {
+      "grid": [
+        1,
+        0
+      ],
+      "source_box": [
+        0,
+        704,
+        469,
+        1408
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 47056,
+      "selected_component_bbox": [
+        140,
+        67,
+        430,
+        508
+      ],
+      "crop_bbox": [
+        140,
+        67,
+        430,
+        508
+      ],
+      "edge_touch": false,
+      "output_size": [
+        67,
+        102
+      ],
+      "paste_position": [
+        30,
+        17
+      ]
+    },
+    {
+      "grid": [
+        1,
+        1
+      ],
+      "source_box": [
+        469,
+        704,
+        938,
+        1408
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 48493,
+      "selected_component_bbox": [
+        129,
+        66,
+        412,
+        508
+      ],
+      "crop_bbox": [
+        129,
+        66,
+        412,
+        508
+      ],
+      "edge_touch": false,
+      "output_size": [
+        65,
+        102
+      ],
+      "paste_position": [
+        31,
+        17
+      ]
+    },
+    {
+      "grid": [
+        1,
+        2
+      ],
+      "source_box": [
+        938,
+        704,
+        1407,
+        1408
+      ],
+      "component_mode": "largest",
+      "component_count": 1,
+      "selected_component_area": 45155,
+      "selected_component_bbox": [
+        30,
+        39,
+        301,
+        508
+      ],
+      "crop_bbox": [
+        30,
+        39,
+        301,
+        508
+      ],
+      "edge_touch": false,
+      "output_size": [
+        62,
+        108
+      ],
+      "paste_position": [
+        33,
+        11
+      ]
+    }
+  ],
+  "edge_touch_frames": []
+}
