@@ -10,6 +10,8 @@ import { nitro } from "nitro/vite";
 import { grokPwaPlugin } from "./scripts/grok-pwa-plugin.mjs";
 // @ts-expect-error JS plugin alongside the TS vite config
 import { appEnvPlugin } from "./scripts/app-env-plugin.mjs";
+// @ts-expect-error JS helper alongside the TS vite config
+import { resolveDevServerHost } from "./scripts/dev-server-host.mjs";
 import { isMigrationFile } from "./scripts/migration-plan.mjs";
 
 /** The files `src/lib/db.ts` globs — same directory, same non-recursive scope. */
@@ -142,12 +144,15 @@ function authPopupPlugin(): Plugin {
   };
 }
 
-// `0.0.0.0:8080` is the live-preview contract — don't change host/port.
+// Port 8080 is the live-preview contract — don't change the port.
+// The bind address is loopback. The sandbox preview proxy lives outside this
+// container and only reaches a wildcard bind, so that stays behind
+// DEV_SERVER_HOST=0.0.0.0 (see scripts/dev-server-host.mjs).
 // The dev server starts once `src/router.tsx` and `src/routes/` exist — see
 // AGENTS.md § "First scaffold".
 export default defineConfig(({ command, isPreview }) => ({
   server: {
-    host: "0.0.0.0",
+    host: resolveDevServerHost(),
     port: 8080,
     strictPort: true,
   },
